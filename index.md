@@ -1,5 +1,3 @@
-This is a discussion document. This doc is public so don't add sensitive data. Please leave notes with your suggestions.
-
 # OpenID Federation Home Organization Picker (HOP) Flow proposal
 
 Mihály Héder, GÉANT TI Incubator
